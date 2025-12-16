@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiência em Vendas, Cultura e Pessoas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        :root {
+            --white: #FFFFFF;
+            --oceanblue: #000080; /* Azul Marinho (Principal) */
+            --babyblue: #A1CAF1;
+            --dark-text: #1a1a1a;
+            --light-grey: #f0f0f0; /* Fundo Suave */
+            --mid-grey: #cccccc;
+            --color-argentina: #74ACDF; /* Azul claro (Destaque) */
+        }
+
+        body {
+            background-color: var(--light-grey);
+            color: var(--dark-text); /* Corrigido para dark-text para melhor legibilidade */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex-grow: 1;
+        }
+
+        .header {
+            background-color: var(--oceanblue);
+            color: var(--white);
+            padding: 30px 0;
+            font-size: 2.2em;
+            font-weight: 500;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-bar {
+            padding: 10px 0;
+            background-color: var(--mid-grey);
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+            color: var(--white);
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        .nav-bar a:hover {
+            color: var(--color-argentina);
+        }
+
+        h2 {
+            color: var(--oceanblue);
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--oceanblue);
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--oceanblue);
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed var(--babyblue); /* Linha divisória sutil */
+        }
+
+        /* 💳 Cartão de Conteúdo (Destaque Principal) */
+        .main-content-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* Coluna única para começar */
+            gap: 30px;
+        }
+        
+        /* O cartão base será usado como wrapper para cada seção */
+        .academic-card {
+            background-color: var(--white);
+            color: var(--dark-text);
+            padding: 30px; /* Ajustado para deixar espaço para três seções */
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border-left: 8px solid var(--color-argentina);
+            margin-bottom: 30px;
+        }
+
+        /* 📜 Lista de Detalhes */
+        .details-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .details-list li {
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            display: flex;
+            align-items: flex-start; /* Alinha o ícone e o texto superiormente */
+        }
+
+        .details-list li i {
+            margin-right: 12px;
+            color: var(--oceanblue);
+            font-size: 1.4em;
+            margin-top: 3px; /* Pequeno ajuste para alinhamento */
+        }
+
+        /* 🖼️ Estilo para Imagens (Adicionais/Contexto) */
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+
+        /* 🦶 Rodapé */
+        .footer {
+            margin-top: auto; /* Empurra o rodapé para baixo */
+            padding: 20px 0;
+            background-color: var(--dark-text);
+            color: var(--mid-grey); /* Usando mid-grey para legibilidade */
+            font-size: 0.9em;
+            text-align: center;
+            width: 100%;
+        }
+
+        /* Responsividade Básica */
+        @media (min-width: 768px) {
+            .main-content-grid {
+                grid-template-columns: repeat(3, 1fr); /* 3 colunas em telas maiores */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <div class="container-nav">
+            <a href="network.html">← Voltar para a Página Viagens</a>
+        </div>
+    </nav>
+    <header class="header">
+        Visão Geral da Experiência Profissional na Argentina
+    </header>
+    <div class="container">
+        <h2>Experiências e Habilidades Chave | Argentina <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png" alt="Imagem da Argentina" height="20"></h2>
+        
+        <div class="main-content-grid">
+            
+            <div class="academic-card">
+                <h3><i class="fas fa-handshake"></i> Vendas e Negócios</h3>
+                
+                <div class="image-container">
+                </div>
+                
+                <ul class="details-list">
+                    <li>
+                        <i class="fas fa-chart-line"></i>
+                        Prospecção e Funil de Vendas: Gestão de pipeline complexo e estratégias de aquisição de clientes (B2B/B2C).
+                    </li>
+                    <li>
+                        <i class="fas fa-money-check-alt"></i>
+                        Negociação Estratégica: Fechamento de contratos de alto valor, foco em rentabilidade e valor agregado.
+                    </li>
+                    <li>
+                        <i class="fas fa-bullseye"></i>
+                        Análise de Mercado: Identificação de novas oportunidades e adaptação de ofertas ao cenário econômico.
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="academic-card">
+                <h3><i class="fas fa-globe-americas"></i> Cultura e Diversidade</h3>
+                
+                <div class="image-container">
+
+                </div>
+
+                <ul class="details-list">
+                    <li>
+                        <i class="fas fa-language"></i>
+                        Comunicação Intercultural: Fluência/proficiência em línguas (Ex: Espanhol/Inglês) para negociações internacionais.
+                    </li>
+                    <li>
+                        <i class="fas fa-seedling"></i>
+                        Adaptabilidade: Experiência em diferentes ambientes de trabalho (Ex: Argentina) e sensibilidade a costumes locais.
+                    </li>
+                    <li>
+                        <i class="fas fa-puzzle-piece"></i>
+                        Global Mindset: Capacidade de integrar práticas e visões de mercado de diferentes regiões.
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="academic-card">
+                <h3><i class="fas fa-users"></i> Gestão de <br>Pessoas</h3>
+                
+                <div class="image-container">
+                    
+                </div>
+                
+                <ul class="details-list">
+                    <li>
+                        <i class="fas fa-user-tie"></i>
+                        Mentoria e Treinamento: Desenvolvimento de talentos e capacitação de equipes de vendas juniores.
+                    </li>
+                    <li>
+                        <i class="fas fa-comments"></i>
+                        Feedback e Comunicação: Habilidade em dar e receber feedback construtivo, mediando conflitos de equipe.
+                    </li>
+                    <li>
+                        <i class="fas fa-chart-pie"></i>
+                        Engajamento: Criação de um ambiente de trabalho motivador e foco em metas de desempenho coletivas.
+                    </li>
+                </ul>
+            </div>
+
+        </div> 
+    </div>
+    
+    <footer class="footer">
+        © 2025 Luciano's Page | Professional Portfolio Design <br>
+        © 2025 Pedro | Modern Web Design
+    </footer>
+
+</body>
+</html>

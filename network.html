@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Global de Viagens de Negócios</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* Paleta de Cores e Variáveis */
+        :root {
+            --white: #FFFFFF;
+            --oceanblue: #000080;
+            --babyblue: #A1CAF1;
+            --dark-text: #1a1a1a;
+            --light-grey: #f0f0f0;
+            --mid-grey: #cccccc;
+
+            /* Cores das Bandeiras para Destaque */
+            --color-argentina: #74ACDF; /* Azul claro/celeste */
+            --color-paraguai: #E33535; /* Vermelho */
+            --color-uruguai: #FFD700; /* Amarelo/Dourado (Sol) */
+            --color-china: #DE2910; /* Vermelho */
+        }
+
+        body {
+            background-color: var(--light-grey);
+            color: var(--dark-text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-bar {
+            padding: 10px;
+            background-color: var(--babyblue);
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+            color: var(--oceanblue);
+            font-weight: bold;
+            padding-left: 20px;
+        }
+
+        .header {
+            background-color: var(--oceanblue);
+            color: var(--white);
+            padding: 30px 0;
+            font-size: 2em;
+            font-weight: 700;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            flex-grow: 1;
+        }
+
+        .main-title {
+            color: var(--oceanblue);
+            font-size: 2.5em;
+            margin: 40px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 3px solid var(--babyblue);
+            padding-bottom: 10px;
+        }
+
+        .travel-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 20px 0;
+        }
+
+        .travel-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            border-left: 8px solid var(--babyblue); 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: box-shadow 0.3s, border-left-color 0.4s ease-in-out;
+        }
+
+        .travel-card:hover {
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            /* A cor da borda será controlada pelo JavaScript */
+        }
+        
+        button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            font-size: 1.5em; 
+            font-weight: bold;
+            color: var(--oceanblue);
+            /* Transição para suavizar a mudança de cor do texto */
+            transition: color 0.3s;
+        }
+
+        button img {
+            max-width: 100%;
+            height: 200px;
+            display: block;
+            border-radius: 8px;
+            transition: opacity 0.3s;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding: 20px 0;
+            background-color: var(--dark-text);
+            color: var(--mid-grey);
+            font-size: 0.9em;
+            text-align: center;
+            width: 100%;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="nav-bar">
+        <a href="home.html">← Voltar para a Página Principal</a>
+    </div>
+    <header class="header">
+        Viagens Internacionais à Negócios
+    </header>
+
+    <div class="container">
+        <h1 class="main-title">Selecione um País para Detalhes de Viagem</h1>
+        <div class="travel-grid">
+            
+            <div class="travel-card" data-country="Argentina" data-border-color="var(--color-argentina)">
+                <button title="Argentina" data-href="argentina.html"> 
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1200px-Flag_of_Argentina.svg.png"
+                        alt="Bandeira da Argentina">
+                </button>
+            </div>
+
+            <div class="travel-card" data-country="Paraguai" data-border-color="var(--color-paraguai)">
+                <button title="Paraguai" data-href="paraguay.html">
+                    <img src="https://static.todamateria.com.br/upload/pa/ra/paraguai.jpg"
+                        alt="Bandeira do Paraguai">
+                </button>
+            </div>
+
+            <div class="travel-card" data-country="Uruguai" data-border-color="var(--color-uruguai)">
+                <button title="Uruguai" data-href="uruguay.html">
+                    <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/6601559-uruguai-bandeira-com-efeito-onda-proporcao-oficial-vetor.jpg"
+                        alt="Bandeira do Uruguai">
+                </button>
+            </div>
+
+            <div class="travel-card" data-country="China" data-border-color="var(--color-china)">
+                <button title="China" data-href="china.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/330px-Flag_of_the_People%27s_Republic_of_China.svg.png"
+                        alt="Bandeira da China">
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        © 2025 Luciano's Page | Professional Portfolio Design <br>
+        © 2025 Pedro | Modern Web Design
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const travelCards = document.querySelectorAll('.travel-card');
+            const defaultBorderColor = 'var(--babyblue)'; // Cor da borda padrão
+
+            travelCards.forEach(card => {
+                const button = card.querySelector('button'); 
+                const countryName = button.getAttribute('title');
+                const imageElement = button.querySelector('img');
+                const originalContent = imageElement.outerHTML; 
+                const hoverColor = card.getAttribute('data-border-color');
+                const targetURL = button.getAttribute('data-href'); // Pega o URL para navegação
+
+                // --- Função 1: Interatividade de Hover (mouseover/mouseout) ---
+                button.addEventListener('mouseover', () => {
+                    // 1. Muda o conteúdo do botão para o texto
+                    button.innerHTML = `${countryName}`;
+                    
+                    // 2. Aplica a cor da bandeira à borda do travel-card pai
+                    card.style.borderLeftColor = hoverColor;
+                    
+                    // Opcional: Efeito extra no texto
+                    button.style.color = 'var(--oceanblue)'; 
+                });
+
+                button.addEventListener('mouseout', () => {
+                    // 1. Restaura o conteúdo original (a imagem)
+                    button.innerHTML = originalContent; 
+                    
+                    // 2. Restaura a cor original da borda do travel-card pai
+                    card.style.borderLeftColor = defaultBorderColor;
+                    
+                    // Opcional: Restaura a cor do texto (embora a imagem já cubra)
+                    button.style.color = 'var(--oceanblue)';
+                });
+
+                // --- Função 2: Navegação (Clique) ---
+                button.addEventListener('click', () => {
+                    if (targetURL) {
+                        // Redireciona o usuário para a página de destino
+                        window.location.href = targetURL;
+                    } else {
+                        console.log(`URL de destino não especificada para ${countryName}.`);
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional: Formação Acadêmica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* 🎨 Paleta de Cores e Variáveis */
+        :root {
+            --white: #FFFFFF;
+            --oceanblue: #000080;
+            /* Azul Marinho (Principal) */
+            --babyblue: #A1CAF1;
+            /* Azul Bebê (Destaque/Acento) */
+            --dark-text: #1a1a1a;
+            --light-grey: #f0f0f0;
+            /* Fundo Suave (Usado no Card) */
+            --mid-grey: #cccccc;
+            /* Usado no Fundo */
+            --background-dark: #333333;
+            /* Novo Fundo Escuro para Destaque */
+        }
+
+        body {
+            /* Alterado para um fundo escuro/texturizado para maior contraste */
+            background-color: var(--light-grey);
+            color: var(--light-grey);
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* 🖼️ Seção Principal e Container */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            /* Espaçamento superior/inferior para destacar */
+            padding: 0 20px;
+            flex-grow: 1;
+            /* Permite que o conteúdo principal ocupe o espaço */
+        }
+
+        /* 🔝 Cabeçalho */
+        .header {
+            background-color: var(--oceanblue);
+            color: var(--white);
+            padding: 30px 0;
+            font-size: 2.2em;
+            font-weight: 800;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+            /* Sombra mais profunda */
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* 🧭 Barra de Navegação */
+        .nav-bar {
+            padding: 10px 0;
+            background-color: var(--babyblue);
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+            color: var(--oceanblue);
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        .nav-bar a:hover {
+            color: var(--dark-text);
+            /* Mudar a cor no hover para feedback */
+        }
+
+        /* 📢 Títulos */
+        h2 {
+            color: var(--oceanblue);
+            /* Título principal em cor de destaque */
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--oceanblue);
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--oceanblue);
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed var(--mid-grey);
+            padding-bottom: 5px;
+        }
+
+        /* 💳 Cartão de Conteúdo (Destaque Principal) */
+        .academic-card {
+            background-color: var(--white);
+            /* Fundo branco para alto contraste */
+            color: var(--dark-text);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            /* Sombra proeminente para profundidade */
+            border-left: 8px solid var(--babyblue);
+            /* Borda lateral marcante */
+        }
+
+        /* 📜 Lista de Detalhes */
+        .details-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .details-list li {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px dotted var(--mid-grey);
+            padding-bottom: 8px;
+        }
+
+        .details-list li i {
+            margin-right: 12px;
+            color: var(--oceanblue);
+            font-size: 1.4em;
+            /* Ícones maiores para impacto */
+        }
+
+        /* 🦶 Rodapé */
+        .footer {
+            margin-top: 50px;
+            padding: 20px 0;
+            background-color: var(--dark-text);
+            color: var(--grey);
+            font-size: 0.9em;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <div class="container-nav">
+            <a href="home.html">← Voltar para a Página Principal</a>
+        </div>
+    </nav>
+
+    <header class="header">
+        Formações Acadêmicas 🎓
+    </header>
+
+    <div class="container">
+        <h2>O Caminho Acadêmico de Luciano</h2>
+
+        <div class="academic-card">
+            <h3>Histórico de Formação</h3>
+
+            <ul class="details-list">
+                <li>
+                    <i class="fas fa-graduation-cap"></i>
+                    Bacharelado em Administração - Instituto Educacional LuzWell (2000-204)
+                </li>
+                <li>
+                    <i class="fas fa-certificate"></i>
+                    Pós-Graduação em Vendas e Negociações - FAAP (2006-2008)
+                </li>
+                <li>
+                    <i class="fas fa-globe"></i>
+                    Curso de Idiomas - Inglês Intermiário visando o mercado de trablho internacional 
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="footer">
+        © 2025 Luciano's Page | Professional Portfolio Design <br>
+        © 2025 Pedro | Modern Web Design
+    </footer>
+</body>
+
+</html>

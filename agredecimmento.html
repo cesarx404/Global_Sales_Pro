@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página_De_Agredeciemento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJdZf55t+c0zWqK+Wp0RkR5x7n7N+q5f2kU1G/K3P/l2QJ0X1F4l4QJ0X1F4l4QJ0X1F4l4QJ0X1F4l4QJ0X1F4l4QJ0X1F4l4Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    :root {
+        --ocean-blue: #000080;
+        --baby-blue: #A1CAF1;
+        --dark-text: #1a1a1a;
+        --light-grey: #f0f0f0;
+        --white: #FFFFFF;
+    }
+    body{
+        background-color: var(--grey);
+        color: var(--dark-text);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        }
+    .nav-bar {
+        padding: 10px 0;
+        background-color: var(--baby-blue);
+        text-align: left;
+        padding-left: 20px;
+        }
+
+    .nav-bar a {
+        text-decoration: none;
+        color: var(--oceanblue);
+        font-weight: 700;
+        transition: color 0.3s;
+        }
+
+    .nav-bar a:hover {
+        color: var(--dark-text);
+        /* Mudar a cor no hover para feedback */
+        }
+    .header {
+        background-color: var(--ocean-blue);
+        color: var(--white);
+        padding: 25px 0;
+        font-size: 1.8em;
+        font-weight: 700;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        }
+        
+    footer {
+        padding: 20px 0;
+        background-color: var(--dark-text);
+        color: var(--white); 
+        font-size: 0.9em;
+        text-align: center;
+        }
+
+    /* Estilo para o player de áudio para harmonizar com o design */
+    .custom-audio-player {
+        width: 100%;
+        margin-top: 1.5rem;
+        }
+</style>
+<body>
+    <nav class="nav-bar">
+        <div class="container-nav">
+            <a href="home.html">← Voltar para a Página Principal</a>
+        </div>
+    </nav>
+    <header class="header">
+       Luciano | Global Sales Pro
+    </header>
+    
+    <audio id="background-audio" autoplay loop>
+        <source src="audio_fundo.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+
+    <div class="bg-white p-6 md:p-12 rounded-2xl shadow-xl">
+
+        <section class="mb-12 border-b pb-8 border-gray-200">
+            <h2 class="text-3xl md:text-4xl font-bold text-[--ocean-blue] mb-6 flex items-center">
+                <i class="fas fa-handshake mr-3 text-[--baby-blue]"></i> 
+            </h2>
+            <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                É um prazer ter você aqui. Abaixo, você pode ouvir uma mensagem de Luciano para você. 
+            </p>
+
+            <h3 class="text-2xl font-semibold text-[--ocean-blue] mt-8 mb-4">
+                <i class="fas fa-volume-up mr-2 text-[--baby-blue]"></i> 
+                Ouça a Mensagem
+            </h3>
+            <audio controls class="custom-audio-player">
+                <source src="meu_audio.mp3" type="audio/mpeg">
+                <source src="meu_audio.ogg" type="audio/ogg">
+                Seu navegador não suporta o player de áudio.
+            </audio>
+
+        </section>
+    </div>
+    <footer class="footer">
+        © 2025 Luciano's Page | Professional Portfolio Design <br>
+        © 2025 Pedro | Modern Web Design
+    </footer>
+</body>
+</html>
